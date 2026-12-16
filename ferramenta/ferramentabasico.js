@@ -3,7 +3,8 @@
 //Ele é usado apenas na seção 2.
 
 //Adiciona a biblioteca cursor.js no html
-document.write(unescape("%3Cscript src='../cursor/build/cursor.min.js' type='text/javascript'%3E%3C/script%3E"));
+document.write('<script src="' + (window.TRYRDP_ROOT || '../') + 'cursor/build/cursor.min.js" type="text/javascript"><\/script>');
+document.write('<link href="' + (window.TRYRDP_ROOT || '../') + 'ferramenta/bodygraph.css" rel="stylesheet"/>');
 
 
 //Variáveis globais auxiliares para a contagem dos vétices(Lugares e transições) e métricas no grafo - para mostrar diferenciação ao usuário

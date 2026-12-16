@@ -1,0 +1,88 @@
+/* Menu único do TryRdP. Os caminhos são relativos à raiz do site. */
+var TRYRDP_MENU = [
+    {
+        id: "intro",
+        titulo: "1-Introdução",
+        icone: "menu_book",
+        itens: [
+            { href: "cap1/introducaoasredesdepetri.html", titulo: "1.1 Introdução às Redes de Petri" },
+            { href: "cap1/elementosbasicos.html", titulo: "1.2 Elementos básicos (lugares, transições, arcos e tokens)" },
+            { href: "cap1/elementosbasicosumexemplo.html", titulo: "1.3 Elementos básicos (exemplo 1)" },
+            { href: "cap1/elementosbasicosexemplodois.html", titulo: "1.4 Elementos básicos (exemplo 2)" },
+            { href: "cap1/ferramentausoqcb.html", titulo: "Exercício do tipo quebra-cabeça" },
+            { href: "cap1/exerciciofixacaoqcb1.html", titulo: "Exercício de Fixação 1" },
+            { href: "cap1/exerciciofixacaoqcb2.html", titulo: "Exercício de Fixação 2" },
+            { href: "cap1/funcionamentocondicao.html", titulo: "1.5 Conceitos fundamentais das redes de Petri (pré-condição, disparo e pós-condição)" },
+            { href: "cap1/funcionamentocondicaoumexemplo.html", titulo: "1.6 Conceitos fundamentais das redes de Petri (pré-condição, disparo e pós-condição) - Exemplo" },
+            { href: "cap1/ferramentauso.html", titulo: "Exercício de Modelagem" },
+            { href: "cap1/exerciciofixacao3.html", titulo: "Exercício de Fixação 3" },
+            { href: "cap1/exerciciofinal1.html", titulo: "Exercício Final 1" }
+        ]
+    },
+    {
+        id: "modelbasico",
+        titulo: "2-Modelagem Básica",
+        icone: "trending_up",
+        itens: [
+            { href: "cap2/modelbasica.html", titulo: "2 Modelagem Básica" },
+            { href: "cap2/redesequencia.html", titulo: "2.1 Redes Elementares (Sequenciamento)" },
+            { href: "cap2/rededistribuicao.html", titulo: "2.2 Redes Elementares (Distribuição)" },
+            { href: "cap2/cap2exfixqcb1.html", titulo: "Exercício de Fixação 4" },
+            { href: "cap2/redejoin.html", titulo: "2.3 Redes Elementares (Junção)" },
+            { href: "cap2/cap2exfixqcb2.html", titulo: "Exercício de Fixação 5" },
+            { href: "cap2/redeescolha.html", titulo: "2.4 Redes Elementares (Escolha Não-Determinística)" },
+            { href: "cap2/cap2exfixqcb3.html", titulo: "Exercício de Fixação 6" },
+            { href: "cap2/buffer.html", titulo: "2.5 Modelagem com Buffer" },
+            { href: "cap2/cap2exfixqcb4.html", titulo: "Exercício de Fixação 7" },
+            { href: "cap2/arcoinibidor.html", titulo: "2.6 Modelagem com Arco Inibidor" },
+            { href: "cap2/arcoinibidorexemplo.html", titulo: "2.7 Modelagem com Arco Inibidor (exemplo)" },
+            { href: "cap2/cap2exfixqcb5.html", titulo: "Exercício de Fixação 8" },
+            { href: "cap2/arcomultivalor.html", titulo: "2.8 Modelagem com Arcos Multivalorados" },
+            { href: "cap2/cap2exfixqcb6.html", titulo: "Exercício de Fixação 9" },
+            { href: "cap2/estocastico.html", titulo: "2.9 Rede de Petri Estocástica" },
+            { href: "cap2/estocasticoimediata.html", titulo: "2.10 Rede de Petri Estocástica (transição imediata e exemplo)" },
+            { href: "cap2/estocasticofila.html", titulo: "2.11 Modelo de Fila e Exemplos" },
+            { href: "cap2/exmodelagem.html", titulo: "Exercício de Modelagem (arco inibidor e transição imediata)" },
+            { href: "cap2/cap2exfix1.html", titulo: "Exercício de Fixação 10" },
+            { href: "cap2/cap2exfix2.html", titulo: "Exercício de Fixação 11" },
+            { href: "cap2/cap2exfix3.html", titulo: "Exercício de Fixação 12" },
+            { href: "cap2/cap2exfix4.html", titulo: "Exercício de Fixação 13" },
+            { href: "cap2/disponibilidade.html", titulo: "2.12 Modelo de Falha e Reparo" },
+            { href: "cap2/cap2exfix5.html", titulo: "Exercício de Fixação 14" },
+            { href: "cap2/cap2exfix6.html", titulo: "Exercício de Fixação 15" },
+            { href: "cap2/cap2exfinal1.html", titulo: "Exercício Final 2" },
+            { href: "cap2/cap2exfinal2.html", titulo: "Exercício Final 3" }
+        ]
+    },
+    {
+        id: "modelavan",
+        titulo: "3-Modelagem Avançada",
+        icone: "functions",
+        itens: [
+            { href: "cap3/modelav.html", titulo: "3 Modelagem Avançada" },
+            { href: "cap3/metricas.html", titulo: "3.1 Métricas" },
+            { href: "cap3/cap3exfix1.html", titulo: "Exercício de Fixação 16" },
+            { href: "cap3/cap3exfix2.html", titulo: "Exercício de Fixação 17" },
+            { href: "cap3/imediataprioridade.html", titulo: "3.2 Transição Imediata (Prioridade)" },
+            { href: "cap3/cap3exfix3.html", titulo: "Exercício de Fixação 18" },
+            { href: "cap3/imediatapeso.html", titulo: "3.3 Transição Imediata (Peso)" },
+            { href: "cap3/cap3exfix4.html", titulo: "Exercício de Fixação 19" },
+            { href: "cap3/imediataguarda.html", titulo: "3.4 Transição Imediata (Expressão de Guarda)" },
+            { href: "cap3/cap3exfix5.html", titulo: "Exercício de Fixação 20" },
+            { href: "cap3/filas.html", titulo: "3.5 Filas e Lei de Little" },
+            { href: "cap3/filasexemplos.html", titulo: "3.6 Filas e Lei de Little (exemplos)" },
+            { href: "cap3/cap3exfix6.html", titulo: "Exercício de Fixação 21" },
+            { href: "cap3/cap3exfix7.html", titulo: "Exercício de Fixação 22" },
+            { href: "cap3/redefilas.html", titulo: "3.7 Rede de Filas Aberta" },
+            { href: "cap3/cap3exfix8.html", titulo: "Exercício de Fixação 23" },
+            { href: "cap3/performace.html", titulo: "3.8 Modelos de Performance" },
+            { href: "cap3/cap3exfix9.html", titulo: "Exercício de Fixação 24" },
+            { href: "cap3/disp.html", titulo: "3.9 Modelos de Disponibilidade" },
+            { href: "cap3/cap3exfix10.html", titulo: "Exercício de Fixação 25" },
+            { href: "cap3/performabilidade.html", titulo: "3.10 Modelos de Performabilidade" },
+            { href: "cap3/cap3exfix11.html", titulo: "Exercício de Fixação 26" },
+            { href: "cap3/cap3exfinal1.html", titulo: "Exercício Final 4" },
+            { href: "cap3/cap3exfinal2.html", titulo: "Exercício Final 5" }
+        ]
+    }
+];

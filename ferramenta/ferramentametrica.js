@@ -1,7 +1,6 @@
 //Adiciona a biblioteca cursor.js no html
-document.write(unescape("%3Cscript src='../cursor/build/cursor.min.js' type='text/javascript'%3E%3C/script%3E"));
-//Adiciona o arquivo bodygraph.css no html . O container indicado com o id 'bodygraph' na função main deve ter class=bodygraph .
-document.write(unescape("%3Clink  href='../ferramenta/bodygraph.css' rel='stylesheet'/%3E"));
+document.write('<script src="' + (window.TRYRDP_ROOT || '../') + 'cursor/build/cursor.min.js" type="text/javascript"><\/script>');
+document.write('<link href="' + (window.TRYRDP_ROOT || '../') + 'ferramenta/bodygraph.css" rel="stylesheet"/>');
 //Observe que a ferramenta usa a biblioteca VEX para caixa de diálogo. A biblioteca está sendo refenciada diretamente no html
 //Observe também que o método alert da classe mxUtils foi modificado usando a biblioteca de caixas de diálogo 'vex'. Para usar o vex vc deve importar ela no html.
 

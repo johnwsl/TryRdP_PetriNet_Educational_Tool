@@ -1,0 +1,15 @@
+{
+  "id": "cap2/cap2exfixqcb5",
+  "chamada": "mainquebracb",
+  "argumentos": [
+    "respostascap2/cap2qcbresp5.xml",
+    "arcomultivalor.html",
+    "qcb25",
+    1
+  ],
+  "scripts": [
+    "cap2/quebracbjs2/cap2qcb5.js",
+    "ferramenta/quebracb.js"
+  ],
+  "conteudo": "<main>\r\n                    <div class=\"container-fluid\">\r\n                        <h1 class=\"mt-4\">2-Modelagem Básica</h1>\r\n                        <ol class=\"breadcrumb mb-4\">\r\n                            <li class=\"breadcrumb-item\">Exercício de Fixação 8</li>\r\n                        </ol>\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <p class=\"text-justify\"> &nbsp; &nbsp; &nbsp; Um computador possui uma memória HD de capacidade de 1000 bytes.\r\n                                    Os dados entram na memória quando são armazenados e saem dela quando são apagados.\r\n                                    No entanto, quando a memória\r\n                                    chega ao limite, o computador envia uma mensagem de alerta. Monte o modelo abaixo que representa o sistema de memória do computador.\r\n                                </p>\r\n                            </div>\r\n                        </div>\r\n\r\n\r\n                        <!-- Conteiners onde se encontra a ferramenta de construção das Redes de Petri-->\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <div id=\"bodygraph\"class=\"bodygraph\"></div>\r\n                            </div>\r\n                        </div>\r\n                        <!--//////////////////////////////////////////////////////////////////////////-->\r\n                    \r\n                    </div>\r\n                </main>\r\n\r\n              <!--Botões voltar e avançar-->\r\n              <div class=\"row\">\r\n                <div class=\"col-sm-12 d-flex justify-content-around mt-4 mb-4\">\r\n\r\n                      <div class=\"well\">\r\n                        <a href=\"arcoinibidorexemplo.html\" class=\"btn btn-dark\" role=\"button\">&nbsp;Voltar&nbsp;</a>\r\n                      </div>\r\n    \r\n                      <div class=\"well\">\r\n                        <a onclick=\"confirm('respostascap2/cap2exfixqcb5.html', 'qcb25')\" class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Ver Resposta</a>\r\n                      </div>\r\n    \r\n                      <div class=\"well\">\r\n                        <a id=\"enviar\" class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Enviar Resposta e Avançar</a>\r\n                      </div>\r\n\r\n                </div>\r\n              </div>\r\n              <!--//////////////////////-->"
+}
