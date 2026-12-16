@@ -2,7 +2,8 @@
     // qxml -> é o endereço do arquivo xml da questão a ser resolvida
 
     //Adiciona o arquivo bodygraph.css no html. O container indicado com o id 'graph' na função main deve ter class=bodygraph .
-    document.write(unescape("%3Clink  href='../ferramenta/bodygraph.css' rel='stylesheet'/%3E"));
+    document.write('<link href="' + (window.TRYRDP_ROOT || '../') + 'ferramenta/bodygraph.css" rel="stylesheet"/>');
+    document.write('<script src="' + (window.TRYRDP_ROOT || '../') + 'cursor/build/cursor.min.js" type="text/javascript"><\/script>');
 
 
     function gerador(graph, qxml, nextpage, ex, pontos)

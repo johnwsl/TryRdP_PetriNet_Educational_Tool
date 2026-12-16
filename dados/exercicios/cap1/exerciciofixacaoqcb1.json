@@ -1,0 +1,15 @@
+{
+  "id": "cap1/exerciciofixacaoqcb1",
+  "chamada": "mainquebracb",
+  "argumentos": [
+    "respostascap1/qcbresp1.xml",
+    "exerciciofixacaoqcb2.html",
+    "qcb11",
+    1
+  ],
+  "scripts": [
+    "ferramenta/quebracb.js",
+    "cap1/quebracbjs1/qcb1.js"
+  ],
+  "conteudo": "<main>\r\n                    <div class=\"container-fluid\">\r\n                        <h1 class=\"mt-4\">1-Introdução</h1>\r\n                        <ol class=\"breadcrumb mb-4\">\r\n                            <li class=\"breadcrumb-item\">Exercício de Fixação 1</li>\r\n                        </ol>\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <p class=\"text-justify\"> &nbsp; &nbsp; &nbsp; \r\n                                    Monte o \"quebra-cabeça\" do sistema de estoque mencionado anteriormente. Nesse sistema ocorrem\r\n                                    duas ações: a chegada de produtos no estoque e a saída de produtos do estoque. \r\n                                    O estoque está inicialmente com três produtos. \r\n                                </p>\r\n                            </div>\r\n                        </div>\r\n\r\n                        <!-- Conteiners onde se encontra a ferramenta de construção das Redes de Petri-->\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <div id=\"bodygraph\"class=\"bodygraph\"></div>\r\n                            </div>\r\n                        </div>\r\n                        <!--//////////////////////////////////////////////////////////////////////////-->\r\n                    \r\n                    </div>\r\n                </main>\r\n\r\n              <!--Botões voltar e avançar (e também 'ver resposta' para os exercícios )-->\r\n              <div class=\"row\">\r\n                <div class=\"col-sm-12 d-flex justify-content-around mt-4 mb-4\">\r\n\r\n                  <div class=\"well\">\r\n                    <a href=\"ferramentausoqcb.html\" class=\"btn btn-dark\" role=\"button\">&nbsp;Voltar&nbsp;</a>\r\n                  </div>\r\n\r\n                  <div class=\"well\">\r\n                    <a onclick=\"confirm('respostascap1/exfixqcb1.html', 'qcb11')\" class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Ver Resposta</a>\r\n                  </div>\r\n\r\n                  <div class=\"well\">\r\n                    <a id=\"enviar\" class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Enviar Resposta e Avançar</a>\r\n                  </div>\r\n\r\n                </div>\r\n              </div>\r\n              <!--//////////////////////-->"
+}

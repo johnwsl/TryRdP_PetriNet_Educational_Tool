@@ -1,0 +1,16 @@
+{
+  "id": "cap3/cap3exfix1",
+  "chamada": "main",
+  "argumentos": [
+    "respostascap3/cap3exfix1resp.xml",
+    "cap3exfix2.html",
+    "exfix31",
+    1,
+    "exmetrica/cap3exfix1m.xml",
+    "respostascap3/simular/simularcap3exfix1.html"
+  ],
+  "scripts": [
+    "ferramenta/ferramentametrica.js"
+  ],
+  "conteudo": "<main>\r\n                    <div class=\"container-fluid\">\r\n                        <h1 class=\"mt-4\">3-Modelagem Avançada</h1>\r\n                        <ol class=\"breadcrumb mb-4\">\r\n                            <li class=\"breadcrumb-item\">Exercício de Fixação 16</li>\r\n                        </ol>\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <p class=\"text-justify\"> &nbsp; &nbsp; &nbsp;\r\n                                    Abaixo, no ambiente de modelagem, é mostrada uma rede de Petri genérica. Os delays das transições temporizadas são:\r\n                                    <em>TransTemp0</em> = 3; <em>TransTemp1</em> = 5; <em>TransTemp2</em> = 2.\r\n                                    Agora escreva quatro métricas que calculam: 1) a quantidade média de tokens no lugar <em>Lugar1</em>;\r\n                                    2) a soma da quantidade média de tokens dos lugares <em>Lugar1</em> e <em>Lugar3</em>;\r\n                                    3) a probabilidade de haver mais que um token no <em>Lugar3</em>;\r\n                                    4) a probabilidade de haver mais que um token no <em>Lugar3</em> ou menos que dois tokens no lugar <em>Lugar2</em>.\r\n                                </p>\r\n                            </div>\r\n                        </div>\r\n\r\n                        <!-- Conteiners onde se encontra a ferramenta de construção das Redes de Petri-->\r\n                        <div class=\"card mb-4\">\r\n                            <div class=\"card-body\">\r\n                                <div id=\"bodygraph\" class=\"bodygraph\">\r\n                                </div>\r\n                            </div>\r\n                        </div>\r\n                        <!--//////////////////////////////////////////////////////////////////////////-->\r\n                    \r\n                    </div>\r\n                </main>\r\n\r\n              <!--Botões voltar e avançar-->\r\n              <div class=\"row\">\r\n                <div class=\"col-sm-12 d-flex justify-content-around mt-4 mb-4\">\r\n\r\n                  <div class=\"well\">\r\n                    <a href=\"metricas.html\" class=\"btn btn-dark\" role=\"button\">&nbsp;Voltar&nbsp;</a>\r\n                  </div>\r\n\r\n                  <div class=\"well\">\r\n                    <a onclick=\"confirm('respostascap3/cap3exfix1.html', 'exfix31')\"\r\n                        class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Ver Resposta</a>\r\n                  </div>\r\n\r\n                  <div class=\"well\">\r\n                    <a id=\"enviar\" class=\"btn btn-dark\" role=\"button\" style=\"color: white;\">Enviar Resposta, Simular Modelo e Avançar</a>\r\n                  </div>\r\n\r\n                </div>\r\n              </div>\r\n              <!--//////////////////////-->"
+}
